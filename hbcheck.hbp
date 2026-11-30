@@ -1,0 +1,12 @@
+# hbcheck: tests for Harbour (like pytest)
+#   hbmk2 hbcheck.hbp            -> lib/<platform>/<compiler>/
+# then tests:  hbmk2 -orun test_*.prg <path>/hbcheck.hbm
+-hblib
+-inc
+-olib/${hb_plat}/${hb_comp}/${hb_name}
+-workdir=obj/${hb_plat}/${hb_comp}
+
+-w3 -es2
+
+hbcheck.prg
+hccore.c

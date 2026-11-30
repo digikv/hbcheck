@@ -1,0 +1,5 @@
+# a test program: every TEST_* function is run by HC_Main(), ASSERT is ready in every file
+#   hbmk2 -orun test_*.prg <path>/hbcheck.hbm
+hbcheck.hbc
+-main=HC_MAIN
+-u+hbcheck.ch

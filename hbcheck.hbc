@@ -1,0 +1,5 @@
+description=hbcheck: tests for Harbour (like pytest)
+
+incpaths=.
+libpaths=lib/${hb_plat}/${hb_comp}
+libs=hbcheck

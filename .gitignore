@@ -1,0 +1,10 @@
+lib/
+obj/
+*.exe
+*.o
+*.obj
+*.blog
+tests/run
+tests/run*
+tests/sample/sample
+*.xml
